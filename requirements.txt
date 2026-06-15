@@ -3,5 +3,5 @@ litellm[proxy]==1.84.0
 httpx==0.28.1
 
 # Tests
-pytest>=9.0.3
+pytest>=9.1.0
 pytest-asyncio>=1.4.0
